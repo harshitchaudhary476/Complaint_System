@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background:#f4f6f8; color:#333; }
+.container { max-width:900px; margin:40px auto; background:white; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.06);}
+nav a{ margin-right:10px; }
+table { width:100%; border-collapse: collapse; }
+table th, table td{ border:1px solid #ddd; padding:8px; text-align:left; }
+.btn { display:inline-block; padding:6px 10px; text-decoration:none; background:#0069d9; color:#fff; border-radius:4px;}
+.btn.red { background:#d9534f;}
+.flash { padding:10px; background:#e2ffd9; border:1px solid #b8e6b0; margin-bottom:10px;}
